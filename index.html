@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Tic-Tac-Toe</h1>
+        <div class="main-content">
+            <div class="container">
+                <div class="game">
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button> 
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>            
+                </div>    
+            </div>
+            <div class="scoreboard">
+                <span id="playerO_score">Player O: 0</span>
+                <span id="playerX_score">Player X: 0</span>
+                <span id="match_info">Match: 1 / 5</span>
+            </div>
+        </div>
+        <div class="game_controls">
+            <button class="controls" id="new_game">New Game</button>
+            <button class="controls" id="new_match">New Match</button>
+            <button class="controls" id="reset_game">Reset Game</button>
+        </div>    
+        <div id="draw_message" class="draw-message" style="display:none;">
+            <span>It's a Draw!</span>
+        </div>
+        <div id="final_result_popup" class="final-result-popup" style="display:none;">
+            <span id="final_result_text"></span>
+            <br>
+            <button class="controls" id="final_new_game">New Game</button>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
